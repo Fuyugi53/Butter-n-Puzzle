@@ -39,7 +39,6 @@ body.dark-mode {
     --window-bg: #808080;
 }
 
-/* Scanlines Effect */
 .scanlines {
     position: fixed;
     top: 0;
@@ -57,7 +56,6 @@ body.dark-mode {
     z-index: 9999;
 }
 
-/* Top Menu Bar */
 .top-menu-bar {
     background: linear-gradient(to bottom, #dfdfdf, #c0c0c0);
     border-bottom: 2px solid var(--border-dark);
@@ -83,7 +81,6 @@ body.dark-mode {
     color: white;
 }
 
-/* Main Desktop Grid */
 .desktop-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -99,7 +96,6 @@ body.dark-mode {
     gap: 10px;
 }
 
-/* OS Window Styling */
 .os-window {
     background: var(--window-bg);
     border: 2px solid;
@@ -171,7 +167,6 @@ body.dark-mode {
     margin-left: 15px;
 }
 
-/* Windows Button */
 .win-btn {
     background: linear-gradient(135deg, #dfdfdf, #808080);
     border: 2px solid;
@@ -192,7 +187,6 @@ body.dark-mode {
     border-color: #000 #dfdfdf #dfdfdf #000;
 }
 
-/* Scrollable Container */
 .story-scroll-container {
     height: 200px;
     overflow-y: auto;
@@ -220,7 +214,6 @@ body.dark-mode {
     color: var(--accent-pink);
 }
 
-/* Skills Container */
 .skills-container {
     display: flex;
     flex-direction: column;
@@ -239,7 +232,6 @@ body.dark-mode {
     color: var(--accent-pink);
 }
 
-/* Featured Project */
 .featured-project {
     background: linear-gradient(135deg, #f5e6d3, #e8d5c4);
     border: 2px solid;
@@ -259,7 +251,6 @@ body.dark-mode {
     text-decoration: underline;
 }
 
-/* Contact Info */
 .contact-info a {
     color: #000080;
     text-decoration: none;
@@ -269,7 +260,6 @@ body.dark-mode {
     text-decoration: underline;
 }
 
-/* Update List */
 .update-list {
     list-style: none;
 }
@@ -283,7 +273,6 @@ body.dark-mode {
     border-bottom: none;
 }
 
-/* Taskbar */
 .taskbar {
     background: linear-gradient(to bottom, #dfdfdf, #c0c0c0);
     border-top: 2px solid;
@@ -357,7 +346,6 @@ body.dark-mode {
     cursor: pointer;
 }
 
-/* Anime Mascot */
 .anime-mascot {
     position: fixed;
     max-width: 150px;
@@ -376,7 +364,6 @@ body.dark-mode {
     left: 10px;
 }
 
-/* Calendar Grid */
 .calendar-grid {
     display: grid;
     grid-template-columns: repeat(7, 1fr);
@@ -406,7 +393,6 @@ body.dark-mode {
     font-weight: bold;
 }
 
-/* Scrollbar Styling */
 ::-webkit-scrollbar {
     width: 16px;
     height: 16px;
@@ -428,7 +414,6 @@ body.dark-mode {
     background: linear-gradient(135deg, #e8e8e8, #909090);
 }
 
-/* Responsive */
 @media (max-width: 768px) {
     .desktop-grid {
         grid-template-columns: 1fr;
@@ -441,5 +426,16 @@ body.dark-mode {
     .top-menu-bar {
         font-size: 11px;
         gap: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .top-menu-bar {
+        font-size: 10px;
+        gap: 5px;
+    }
+
+    .os-window {
+        min-width: 200px;
     }
 }
